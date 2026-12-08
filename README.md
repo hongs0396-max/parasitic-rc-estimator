@@ -7,7 +7,8 @@ circuit node from layout geometry and per-unit process targets, and checks how
 much of a measured pre- vs. post-layout delay shift that parasitic load explains.
 
 Built to re-check a delay anomaly found in my own standard-cell layouts
-(0.5 µm CMOS, Calibre PEX).
+(0.5 µm CMOS, Calibre PEX). The layouts and the full pre- vs. post-layout results are in
+[custom-ic-design](https://github.com/hongs0396-max/custom-ic-design#3-logic-cell-layouts-6-cells).
 
 ## Background
 

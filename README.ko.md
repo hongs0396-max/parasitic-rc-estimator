@@ -7,7 +7,8 @@
 Python 도구입니다.
 
 직접 설계한 스탠다드 셀 레이아웃(0.5 µm CMOS, Calibre PEX)에서 발견한 지연 이상치를
-다시 검토하기 위해 만들었습니다.
+다시 검토하기 위해 만들었습니다. 셀 레이아웃과 전체 Pre/Post-layout 결과는
+[custom-ic-design](https://github.com/hongs0396-max/custom-ic-design/blob/main/README.ko.md#3-로직-셀-레이아웃-6종)에 있습니다.
 
 ## 배경
 
